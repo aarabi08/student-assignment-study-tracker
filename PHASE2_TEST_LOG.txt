@@ -1,0 +1,43 @@
+Student Assignment and Study Tracker - Phase 2 Test Log
+Course: Introduction to Python Programming (DBTE7556)
+Test environment: Python 3.13.5
+Test framework: Python unittest
+Test command: python -m unittest -v
+
+Test 1: Add a normal assignment
+Input: Title=Python Project; Subject=Introduction to Python; Due date=03-12-2026
+Expected: Assignment is created with ID A001 and status Pending.
+Actual: Assignment created with ID A001 and status Pending.
+Result: PASS
+
+Test 2: Valid boundary date
+Input: Due date=29-02-2028
+Expected: The valid leap-day date is accepted.
+Actual: Assignment was created with due date 29-02-2028.
+Result: PASS
+
+Test 3: Invalid date followed by correction
+Input: First enter 31-02-2026, then correct it to 03-12-2026.
+Expected: ValueError is caught using try/except; no record is added for the invalid date. The corrected date creates one record only.
+Actual: Invalid date raised the expected ValueError and the assignment list stayed unchanged. The corrected date created one assignment with ID A001.
+Result: PASS
+
+Test 4: Search by keyword
+Input: Search for pYtHoN when an assignment titled Python Project exists.
+Expected: Search finds the assignment regardless of letter case.
+Actual: One matching assignment was returned.
+Result: PASS
+
+Test 5: Mark assignment completed
+Input: Mark an existing assignment ID as completed.
+Expected: Status changes to Completed and summary counts update.
+Actual: Status changed to Completed; summary showed total=1, pending=0, completed=1.
+Result: PASS
+
+Test 6: Save, restart and retrieve
+Input: Save an assignment with Completed status, then create a new StudyTracker using the same JSON file.
+Expected: The saved assignment and Completed status are restored.
+Actual: The restarted tracker loaded the same assignment and status.
+Result: PASS
+
+Overall: 6 tests passed; 0 tests failed.

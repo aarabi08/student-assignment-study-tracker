@@ -1,0 +1,16 @@
+[
+    {
+        "assignment_id": "A001",
+        "title": "Python Practice Task",
+        "subject": "Introduction to Python",
+        "due_date": "05-12-2026",
+        "status": "Pending"
+    },
+    {
+        "assignment_id": "A002",
+        "title": "HTML Portfolio Update",
+        "subject": "Web Technologies",
+        "due_date": "08-12-2026",
+        "status": "Completed"
+    }
+]

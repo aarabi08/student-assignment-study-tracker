@@ -1,0 +1,15 @@
+Student Assignment and Study Tracker - Phase 3 Test Log
+Course: Introduction to Python Programming (DBTE7556)
+Student: Aarabi K R | PNR: 26030321001
+Environment: Python 3.13.5 | Gradio 6.5.1 | unittest
+
+Automated test results (6 test methods):
+1. Add assignment: A001 appeared in the table with Pending status and was saved to JSON. PASS
+2. Invalid date: 31-02-2026 was rejected; the existing assignment list remained unchanged. PASS
+3. Search match: mixed-case keyword found the matching assignment. PASS
+4. No search match: displayed “No matching assignment found.” PASS
+5. Complete and restart: status changed to Completed and the new tracker loaded the same status from JSON. PASS
+6. View assignments: returned the saved row and correct summary counts. PASS
+
+Overall: 6 automated test methods passed; 0 failed.
+Manual demonstration: The Gradio app was launched in Google Colab. A record was entered, saved, the application was restarted and the saved record was retrieved. The student captured the application screenshot for submission.
