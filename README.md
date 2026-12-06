@@ -20,7 +20,7 @@ A Gradio application for adding, viewing, searching and completing student assig
 - `progress_review.md` — project progress record.
 - `Phase2_Implementation_and_Tests.ipynb` — Colab / Jupyter notebook showing Phase 2 implementation and tests.
 - `Phase3_Colab_Launcher.ipynb` — optional notebook used to launch the Gradio app in Colab.
-- `Final_Report_DRAFT.docx` — report draft (insert screenshot and GitHub URL before submission).
+- `Final_Report_DRAFT.docx` — report.
 
 ## Requirements
 - Python 3.10 or newer
@@ -51,4 +51,4 @@ python -m unittest discover -s tests -v
 Colab runtime storage is temporary. Download the latest `assignments.json` after testing so you retain a copy of the saved records.
 
 ## AI-use declaration
-ChatGPT (OpenAI) assisted with brainstorming, code drafting and explanation, test planning, troubleshooting and report preparation. The student ran the tests and application and checked the observed results, and should be prepared to explain the submitted code during the viva.
+ChatGPT (OpenAI) assisted with brainstorming, code drafting and explanation, test planning, troubleshooting and report preparation. The student ran the tests and application and checked the observed results.
