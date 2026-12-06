@@ -50,10 +50,5 @@ python -m unittest discover -s tests -v
 ## Google Colab note
 Colab runtime storage is temporary. Download the latest `assignments.json` after testing so you retain a copy of the saved records.
 
-## Evidence to add before final upload
-- Add the actual application screenshot as `evidence/screenshot.png`.
-- Insert the screenshot into Section 4 of the final report.
-- Replace the GitHub URL placeholder on the report cover with the repository link.
-
 ## AI-use declaration
 ChatGPT (OpenAI) assisted with brainstorming, code drafting and explanation, test planning, troubleshooting and report preparation. The student ran the tests and application and checked the observed results, and should be prepared to explain the submitted code during the viva.
